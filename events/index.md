@@ -13,7 +13,7 @@ nav:
 
 On **December 10, 2026**, the **ELLIS Sites NeurIPS Fest 2026** meets the mini-conference **Cookies with GraML**. Expect several lightning talks on **"AI for Science"** followed by a **poster session** with ample time to celebrate, connect, collaborate (and eat cookies).
 
-Registration and poster submission are possible until **November 25, 2026**.
+Registration and poster submission are possible until **December 6, 2026**.
 
 {%
   include button.html
